@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>E-Grocery Super Market</title>
+   <style>   
+  
+    .navbar {
+      border: black;
+      background-color: rgb(167, 163, 107);
+      padding: 15px;
+      color: white;
+      text-align:center;
+      font-size: 50px;
+      display: grid;
+    }
+     .navbar h1{
+      color: rgb(19, 18, 18);
+      font-size: 40px;
+    }
+    .navbar h2{
+      color: #d7d0d5;
+      font-size: 30px;
+    }
+      .navbar input {
+      padding: 8px;
+      border-radius: 5px;
+      border: black;
+      width: 200px;
+     }
+
+    .products {
+      display: inline-block;
+      margin-top: 20px;
+      object-fit: cover;
+    }
+
+    .product-box {
+      width: 200px;
+      border: 2px solid #171515;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+      background-color: #white;
+      margin: 15px;
+      display: inline-block;
+      object-fit: cover;
+    }
+
+    .product-box:HOVER{
+      width: 250px;
+      background-color: #ccc;
+    }
+    .product-box img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product-box h3 {
+      font-size: 20px;
+      margin: 10px 0;
+    }
+
+    .product-box p {
+      color: rgb(77, 160, 28);
+      font-weight: bold;
+    }
+
+    .product-box button {
+      background-color: #2564a2;
+      border:hwb(from color h w b);
+      padding: 8px;
+      border-radius: 5px;
+      
+    }
+    .product-box button:hover{
+      background-color: rgba(68, 88, 142, 0.721);
+    }
+
+        .ratingp2 {
+        display: inline-block;       
+        gap: 5px;  
+        color: gold;          
+    }
+       .rating img {
+       width: 25px;         
+       height: 25px;
+    }
+
+
+    .options-bar {
+        display: block;
+       align-items: center;
+       background-color: #f2f2f2;
+       padding: 10px 20px;
+       border-bottom: 2px solid #ddd;
+    }
+
+   .search-box {
+      display:inline-block;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .search-button {
+      padding: 10px 20px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+     .search-container {
+      text-align: center;
+      margin-top: 100px;
+     }
+
+    button {
+      background-color: #007bff; 
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+     .btn:hover {
+      background-color: #0056b3; 
+      transform: scale(1.3);
+      box-shadow: #007bff;
+      transition: 0,3s;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+   
+    <img src="https://static.vecteezy.com/system/resources/previews/025/379/713/original/creative-grocery-store-logo-with-a-shop-basket-design-concept-illustration-symbol-icon-vector.jpg" alt="logo" width="100px">
+    <h1> E-Grocery Super Market</h1>
+    <h2>WHATEVER THE OCCASION,WE'VE GOT YOU COVERED</h2>
+    <input type="text" placeholder="search  E-Grocery  🔍"  width="50px">
+  </div>
+
+
+  <div class="products">
+    <div class="product-box">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.xHxYZkNM-9wKpFjix4hg8wHaHa?r=0&pid=Api&P=0&h=180" alt="HALDIRAMAN'S SEV BHUJIA" height="200px">
+      <h3>HALDIRAMAN'S SEV BHUJIA</h3>
+      <p>₹30 <s>₹40</s></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐☆☆</p>
+    </div>
+
+     <div class="product-box">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.afwgJnHwjfz4HxAYIxSk_gHaHa?r=0&pid=Api&P=0&h=180" alt="NUTRICHOICE DIGESTIVE">
+      <h3>NUTRICHOICE DIGESTIVE</h3>
+      <p>₹169 <s>₹220</s></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐☆⭐☆</p>
+    </div>
+
+    <div class="product-box">
+      <img src="https://www.kitkat.cz/sites/default/files/2025-03/KITKAT%20TABULKA%20DOUBLE%20CHOCOLATE_.png" alt="KITKAT CHOCOLATE">
+      <h3>KITKAT CHOCOLATE</h3>
+      <p>₹40 <s>₹45</s></p> 
+      <button class="button">+Add</button>
+      <p2 class="rating">☆⭐⭐⭐☆</p>
+    </div>
+  </div>
+     
+     <div class="product-box">
+      <img src="https://i5.walmartimages.com/asr/8d6d634f-6e24-4985-b5c9-8880e826c0c4_1.576dbb209f1729a78651864b9e88a2bd.jpeg" alt="ONION POTATO CHIPS">
+      <h3>ONION POTATO CHIPS</h3>
+      <p>₹20</p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐☆☆☆</p>
+    </div>
+  </div>
+
+      <div class="product-box">
+      <img src="https://chaldn.com/_mpimage/act-ii-classic-salted-instant-popcorn-50-gm?src=https:%2F%2Feggyolk.chaldal.com%2Fapi%2FPicture%2FRaw%3FpictureId%3D122885&q=best&v=1&m=1600" alt="SALTED INSTANT POPCORN">
+       <h3>SALTED INSTANT POPCORN</h3>
+      <p>₹25</p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+    </div>
+  </div>
+
+     <div class="product-box">
+      <img src="https://thekeralastore.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-11-at-09.45.55.jpeg" alt="BANANA CHIPS">
+       <h3>BANANA CHIPS</h3>
+      <p>₹100<S>₹135</S></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+    </div>
+  </div>
+
+     <div class="product-box">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.nLn8l4yvRr8vcANA4Kq7GQHaHa?r=0&pid=Api&P=0&h=180" alt="BLUEBERRY GREEK YOUGRT" height="180">
+      <h3>BLUEBERRY GREEK YOUGRT</h3>
+      <p>₹670 <S>₹745</S></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+  </div>
+     
+     <div class="product-box">
+      <img src="https://dipsmart.co.uk/wp-content/uploads/2025/10/633C4ECC-6F22-49E6-A3B7-42129B846C05-700x700.png" alt=" AMUL CHEES" heigh="180px">
+       <h3>AMUL CHEES</h3>
+      <p>₹196 <S>₹200</S></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+    </div>
+  </div>
+
+     <div class="product-box">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.eiVbwo3arksz1owlCGDORQHaHa?r=0&pid=Api&P=0&h=180" alt="KELOGG'S CORN FLAKES" height="180">
+       <h3>KELOGG'S CORN FLAKES</h3>
+      <p>₹479 <S>745</S></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐☆☆☆☆</p>
+    </div>
+  </div>
+    
+   <div class="product-box">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.7Grx5PVigrWkfieUJoNDPQHaHa?r=0&pid=Api&P=0&h=180" alt="CHANA JOR GARAM">
+       <h3>CHANA JOR GARAM</h3>
+      <p>₹10 <s>₹15</s></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐☆☆</p>
+    </div>
+  </div>
+
+     <div class="product-box">
+      <img src="https://5.imimg.com/data5/SELLER/Default/2024/1/379459507/QC/QR/ET/204331230/a1-1-1000x1000.jpeg" alt="CADBURY CHOCOLATE" height="160">
+       <h3>CADBURY CHOCOLATE</h3>
+      <p>₹10 <s>₹15</s></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+    </div>
+  </div>
+
+     <div class="product-box">
+      <img src="https://www.bigbasket.com/media/uploads/p/l/40053574_2-balaji-namkeen-aloo-sev.jpg" alt="ALOO SEV">
+      <h3>ALOO SEV</h3>
+      <p>₹70 <S>₹80</S></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+  </div>
+     
+    <div class="product-box">
+      <img src="https://myspicemarket.com/cdn/shop/files/image_6b12b1a7-b118-4d35-b559-918a3433b18b_1200x1200.jpg?v=1688497617" alt="SEV MAMRA">
+       <h3>SEV MAMRA</h3>
+      <p>₹10 <s>₹15</s></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+    </div>
+  </div>
+
+     <div class="product-box">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.-jlcd5rymGiD2a-zS3sgGQHaHa?r=0&pid=Api&P=0&h=180" alt="METHI KHAKHRA">
+       <h3>METHI KHAKHRA</h3>
+      <p>₹40 <s>₹45</s></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐☆</p>
+    </div>
+  
+      <div class="product-box">
+      <img src="https://savecobradford.co.uk/cdn/shop/files/Balaji-Chana-Dal-400g.jpg?v=1753108078" alt="CHANA DAAL">
+       <h3>CHANA DAAL</h3>
+      <p>₹40 <s>₹45</s></p>
+      <button class="button">+Add</button>
+      <p2 class="rating">⭐⭐⭐⭐⭐</p>
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+
+
+</body>
+</html>
